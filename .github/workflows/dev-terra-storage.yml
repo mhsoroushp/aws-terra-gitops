@@ -6,14 +6,16 @@ env:
   WORKDIR: environments/dev/storage
 
 on:
-  push:
-    branches: [ "main" ]
-    paths:
-      - "environments/dev/storage/**"
-  pull_request:
-    branches: [ "main" ]
-    paths:
-      - "environments/dev/storage/**"
+  # push:
+  #   branches: [ "main" ]
+  #   paths:
+  #     - "environments/dev/storage/**"
+  #     - "environments/modules/**"
+  # pull_request:
+  #   branches: [ "main" ]
+  #   paths:
+  #     - "environments/dev/storage/**"
+  #     - "environments/modules/**"
   workflow_dispatch:
 
 jobs:
