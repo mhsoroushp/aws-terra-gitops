@@ -57,12 +57,12 @@ jobs:
         working-directory: ${{ env.WORKDIR }}
         run: terraform fmt -check
 
-      # # Generate Terraform execution plan
-      # - name: Terraform Plan
-      #   working-directory: ${{ env.WORKDIR }}
-      #   run: terraform plan
+      # Generate Terraform execution plan
+      - name: Terraform Plan
+        working-directory: ${{ env.WORKDIR }}
+        run: terraform plan
 
-      # # Apply infrastructure changes
-      # - name: Terraform Apply
-      #   working-directory: ${{ env.WORKDIR }}
-      #   run: terraform apply -auto-approve
+      # Apply infrastructure changes
+      - name: Terraform Apply
+        working-directory: ${{ env.WORKDIR }}
+        run: terraform apply -auto-approve
