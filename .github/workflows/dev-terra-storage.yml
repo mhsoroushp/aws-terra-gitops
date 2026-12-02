@@ -4,6 +4,8 @@ name: Dev Terra Storage CI
 
 env:
   WORKDIR: environments/dev/storage
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
 
 on:
   push:
@@ -17,6 +19,14 @@ on:
       - "environments/dev/storage/**"
       - "environments/modules/**"
   workflow_dispatch:
+
+
+
+
+  
+permissions:
+  contents: read
+  id-token: write 
 
 jobs:
   build:
